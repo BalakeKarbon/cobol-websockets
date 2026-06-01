@@ -45,7 +45,7 @@
              RETURNING WS-RET.
            GOBACK.
        ONMSG-PARA.
-           CALL 'cobdom_inner_html' USING 'chatDiv', LS-MSG
+           CALL 'cobdom_append_html' USING 'chatDiv', LS-MSG
              RETURNING WS-RET.
            GOBACK.
        ONERR-PARA.
